@@ -85,14 +85,15 @@ test("seed data valid", function()
 	for name, e in pairs(ns.SubZones) do check(name, e) end
 end)
 
-local WEATHER_ZONES = { "Elwynn Forest","Stormwind City","Redridge Mountains","Westfall","Duskwood","Deadwind Pass","Stranglethorn Vale","Swamp of Sorrows","Blasted Lands","Burning Steppes","Searing Gorge","Badlands","Dun Morogh","Ironforge","Loch Modan","Wetlands","Arathi Highlands","Hillsbrad Foothills","Alterac Mountains","The Hinterlands","Silverpine Forest","Tirisfal Glades","Undercity","Western Plaguelands","Eastern Plaguelands","Durotar","Orgrimmar","The Barrens","Mulgore","Thunder Bluff","Teldrassil","Darnassus","Darkshore","Ashenvale","Moonglade","Stonetalon Mountains","Desolace","Feralas","Dustwallow Marsh","Thousand Needles","Tanaris","Un'Goro Crater","Silithus","Felwood","Azshara","Winterspring" }
+local WEATHER_ZONES = { "Elwynn Forest","Stormwind City","Redridge Mountains","Westfall","Duskwood","Deadwind Pass","Stranglethorn Vale","Swamp of Sorrows","Blasted Lands","Burning Steppes","Searing Gorge","Badlands","Dun Morogh","Ironforge","Loch Modan","Wetlands","Arathi Highlands","Hillsbrad Foothills","Alterac Mountains","The Hinterlands","Silverpine Forest","Tirisfal Glades","Undercity","Western Plaguelands","Eastern Plaguelands","Durotar","Orgrimmar","The Barrens","Mulgore","Thunder Bluff","Teldrassil","Darnassus","Darkshore","Ashenvale","Moonglade","Stonetalon Mountains","Desolace","Feralas","Dustwallow Marsh","Thousand Needles","Tanaris","Un'Goro Crater","Silithus","Felwood","Azshara","Winterspring",
+                       "Zephras Isle","The Riverglades","Shen'dralas","Mount Hyjal" }
 local INSTANCES = { "Blackrock Depths", "Maraudon", "Dire Maul", "Scholomance", "Stratholme", "Zul'Farrak",
                     "Sunken Temple", "Blackrock Spire", "Molten Core" }
 local CITIES = { ["Stormwind City"] = true, ["Ironforge"] = true, ["Undercity"] = true, ["Orgrimmar"] = true,
                  ["Thunder Bluff"] = true, ["Darnassus"] = true }
 
 test("covers weather zones and instances", function()
-	eq(#WEATHER_ZONES, 46)
+	eq(#WEATHER_ZONES, 50)
 	for _, name in ipairs(WEATHER_ZONES) do ok(ns.Zones[name], name) end
 	for _, name in ipairs(INSTANCES) do ok(ns.Zones[name], name) end
 end)

@@ -427,6 +427,30 @@ ns.Zones = {
 		res = { thorium = 3, mithril = 1, truesilver = 1, icecap = 3, silversage = 1, dreamfoil = 1,
 		        ruggedleather = 3, thickleather = 1, whitescale = 2, squid = 2, nightfin = 1 } },
 
+	------------------------------------------------------------------ WoW Forever
+	-- Resources follow each zone's level range, as in the classic zones of the same levels.
+	["Zephras Isle"] = { terrain = "grassland", ground = "soil", water = "lake", wild = "settled",
+		fishSkill = 1, skinSkill = 25,
+		flavor = "A green isle adrift on the wind; walk far enough and the ground gives way to sky.",
+		res = { copper = 3, tin = 1, peacebloom = 3, silverleaf = 3, earthroot = 2, mageroyal = 1,
+		        lightleather = 3, smallfish = 3 } },
+	["The Riverglades"] = { terrain = "grassland", ground = "soil", water = "river", wild = "frontier",
+		fishSkill = 130, skinSkill = 175,
+		flavor = "Broad rivers wind through tall grass; barges and frontier stockades line the banks.",
+		res = { iron = 3, gold = 2, mithril = 2, truesilver = 1, liferoot = 3, fadeleaf = 2, goldthorn = 2,
+		        khadgar = 2, kingsblood = 2, heavyleather = 3, thickleather = 2,
+		        catfish = 3, blackmouth = 1 } },
+	["Shen'dralas"] = { terrain = "forest", tone = "violet", ground = "soil", water = "river", wild = "wild",
+		fishSkill = 205, skinSkill = 225,
+		flavor = "A hidden valley of old elven stonework; centaur war-drums echo off the walls.",
+		res = { mithril = 3, truesilver = 2, gold = 1, khadgar = 2, sungrass = 2, purplelotus = 2,
+		        goldthorn = 2, thickleather = 3, heavyleather = 1, trout = 2, catfish = 1 } },
+	["Mount Hyjal"] = { terrain = "mountains", tone = "snow", ground = "rock", water = "lake", wild = "wild",
+		fishSkill = 330, skinSkill = 290,
+		flavor = "The World Tree's mountain, scarred by the Legion's fire; snow lies on the high slopes.",
+		res = { thorium = 3, mithril = 1, truesilver = 1, icecap = 2, silversage = 2, dreamfoil = 1,
+		        sansam = 1, ruggedleather = 3, whitescale = 2, nightfin = 1 } },
+
 	------------------------------------------------------------------ Instances
 	["Blackrock Depths"] = { terrain = "underground", fishSkill = 330, skinSkill = 260,
 		res = { darkiron = 3, mithril = 2, truesilver = 1, gold = 1, thorium = 1, ruggedleather = 1 } },
