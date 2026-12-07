@@ -14,3 +14,6 @@ Thumbs.db
 # Release builds (.github/scripts/release.py)
 dist/
 notes.md
+
+# Design notes: kept locally, not in the repo
+docs/superpowers/
